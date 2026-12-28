@@ -1,0 +1,29 @@
+display screen resolutions 
+    big monitor - 2560 x 1440
+    small monitor - 1920 x 1080
+    laptop - 2880 x 1800
+in-browser screen sizes
+    big monitor -
+    small monitor - 
+    laptop - 1440 x 814.5
+pat says for mobile screens its 768px for the
+width to make it mobile or smaller like 650px
+
+anyway so the process is mostly just like 
+change the column layout to be less columns
+
+general changes
+    replace the words for the style switching to be icons
+    finally figure out the damn gallery thing
+    remove back home button from desktop layout
+
+about me
+    change make image without the lines
+    center that
+    with css just make solid boxes where the end is @ center
+
+for mobile layout
+    sidebar goes on the up
+    make the go back button the left arrow symbol
+    make version of name w/o last name
+    make horizontal wave bar
