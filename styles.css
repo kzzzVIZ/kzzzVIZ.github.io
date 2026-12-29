@@ -88,15 +88,20 @@ p {
 .waveBorder {
     align-self: flex-start;
     display: flex;
-    background-image: url("wavy bar.svg");
-    background-repeat: repeat-y;
     height: 100vh;
-    min-width: 40px;
 
     &.right {
         position: sticky;
         top: 0;
+        height: 100vh;
         transform: rotate(180deg);
+    }
+
+    &.bottom {
+        display: none;
+        position: fixed;
+        bottom: 0;
+        width: 100vw;
     }
 }
 
@@ -258,7 +263,7 @@ p {
     max-width: 700px;
     height: 100%;
     overflow: auto;
-    scrollbar-color: #39c5bb #573DFF;
+    scrollbar-color: #ff1098 #573DFF;
     scrollbar-width: auto;
 }
 
@@ -742,42 +747,18 @@ li {
         display: none;
     }
 
-    .waveBorder {
-        align-self: unset;
-        display: unset;
-        background-image: url("wavy bar hori.svg");
-        background-repeat: no-repeat;
-        height: 3rem;
-        width: 100vw;
-
-        &.right {
-            position: fixed;
-            left: 0;
-            bottom: 0;
-            z-index: 1;
-            transform: unset;
-        }
+    .waveBorder.right {
+        display: none;
     }
-/* .waveBorder {
-    align-self: flex-start;
-    display: flex;
-    background-image: url("wavy bar.svg");
-    background-repeat: repeat-y;
-    height: 100vh;
-    min-width: 40px;
-
-    &.right {
-        position: sticky;
-        top: 0;
-        transform: rotate(180deg);
+    .waveBorder.bottom {
+        display: flex;
+        height: unset;
     }
-} */
 
 
     .content {
         width: 100vw;
     }
-
     .featured {
         padding: 1rem;
         gap: 1rem;
@@ -788,7 +769,6 @@ li {
             height: auto;
         }
     }
-
     .sectionTitle {
         width: 20rem;
     }
