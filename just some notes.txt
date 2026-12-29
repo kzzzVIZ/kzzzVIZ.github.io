@@ -12,8 +12,10 @@ general changes
     replace the words for the style switching to be icons
     finally figure out the damn gallery thing
     remove back home button from desktop layout
+    figure out why the art pgs arent working in the preview
 
 about me
+    just fix the whole damn thing
     change make image without the lines
     center that
     with css just make solid boxes where the end is @ center
@@ -22,4 +24,3 @@ for mobile layout
     sidebar goes on the up and slide down
     make the go back button the left arrow symbol
     make version of name w/o last name
-    figure out the footer
